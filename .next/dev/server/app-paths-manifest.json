@@ -1,0 +1,8 @@
+{
+  "/api/display-token/route": "app/api/display-token/route.js",
+  "/contents/page": "app/contents/page.js",
+  "/displays/[id]/page": "app/displays/[id]/page.js",
+  "/displays/page": "app/displays/page.js",
+  "/playlists/[id]/page": "app/playlists/[id]/page.js",
+  "/playlists/page": "app/playlists/page.js"
+}
